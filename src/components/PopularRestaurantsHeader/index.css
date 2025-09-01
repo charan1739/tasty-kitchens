@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  font-family: Dm Sans, sans-serif;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.popular-restaurants-header2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 80%;
+}
+
+.popular-restaurants-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #183B56;
+    margin: 0;
+    align-self: start;
+}
+
+.popular-restaurants-header p {
+    font-size: 16px;
+    font-weight: 500;
+    color: #64748B;
+    margin-top: 8px;
+    align-self: start;
+}
+.popular-restaurants-subheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.popular-restaurants-subheader > div {
+    display: flex;
+    align-items: center;
+    gap: 6px;   
+    margin-right: 50px;
+    cursor: pointer; 
+  }
+  
+  .filter-icon {
+    width: 24px;
+    height: 24px;
+    color: #183B56; 
+    margin-right: 8px;
+  }
+  
+  .filter-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #183B56;
+  }
+
+  .filter-select{
+   border: none;
+  }
+  .popular-restaurants-header2 hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #CBD2D9; /* light gray line */
+    margin-top: 15px;
+  }
+  

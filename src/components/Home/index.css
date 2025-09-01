@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: Dm Sans, sans-serif;
+}
+
+.home-hero-section {
+  background-color: #ffffff;
+  width: 100vw;
+  padding: 20px;   /* gives space around carousel */
+}
+
+.carousel {
+  width: 100%;
+  height: 300px;   /* fixed height */
+  object-fit: cover;
+  border-radius: 8px; /* optional rounded edges */
+}
+
+.popular-restaurants-header {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.popular-restaurants-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 equal columns */
+  grid-template-rows: repeat(3, auto);
+  gap: 20px;  
+  width: 80%; 
+  padding: 20px;
+}
+

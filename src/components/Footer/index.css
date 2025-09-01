@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: Dm Sans, sans-serif;
+}
+
+.footer{
+   background-color: #0F172A;
+   width: 100vw;
+   display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    height: 50vh;
+}
+
+.footer-logo{
+  display: flex;
+}
+.footer-title{
+  color: #FFFFFF;
+  font-size: 32px;
+  font-weight: 700;
+  margin-left: 10px;
+}
+.footer-description{
+  margin-top: 30px;
+  color: #FFFFFF;
+  font-size: 24px;
+  font-weight: 400;
+  margin-top: 10px;
+  text-align: center;
+  width: 60%;
+}
+
+.footer-icon{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 20%;
+  margin-top: 30px;
+}

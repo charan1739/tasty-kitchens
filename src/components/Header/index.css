@@ -1,0 +1,149 @@
+/* Navigation Bar Styling */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+body {
+  font-family: 'DM Sans', sans-serif;
+}
+.navbar {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #F8FAFC;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 12px 24px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  height: 100px;
+}
+
+/* Logo Section */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.logo-icon {
+  color: #F7931E;
+  font-size: 24px;
+}
+
+.logo-text {
+  color: #F7931E;
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 30px;
+  margin-left: 14px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  color: #F7931E;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(247, 147, 30, 0.1);
+}
+
+/* Cart Link */
+.cart-link {
+  color: #334155;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.cart-link:hover {
+  background-color: rgba(51, 65, 85, 0.1);
+}
+
+/* Active Button (Logout) */
+.btn-active {
+  background-color: #F7931E;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-active:hover {
+  background-color: #e6841a;
+  transform: translateY(-1px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 12px 16px;
+  }
+  
+  .nav-links {
+    gap: 16px;
+  }
+  
+  .nav-link,
+  .cart-link {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+  
+  .btn-active {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  font-size: 18px;
+  font-weight: 500;
+  color: #334155;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #F7931E;
+}
+
+.active-link {
+  color: #F7931E;
+  font-weight: 700;
+  border-bottom: 2px solid #F7931E;
+  padding-bottom: 4px;
+}

@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: Dm Sans, sans-serif;
+}
+.restaurent-bg-container{
+   background-color: #333333;
+   height: 344px;
+   width: 100vw;
+}
+.restaurent-logos-container{
+  background-image: url("https://res.cloudinary.com/dmtisuhma/image/upload/v1756460913/Group_7418_wjwg18.png");
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.restaurent-logo{
+  width: 445px;
+  height: 280px;
+  border-radius: 8px;
+}
+
+.restaurent-details-card{
+  display: flex;
+  align-items: center;
+  margin-left: 150px;
+}
+
+.restaurent-info{
+  margin-left: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.restaurent-name{
+  font-size: 36px;
+  font-weight: 500;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+}
+
+.restaurent-cuisine{
+  font-size: 16px;
+  font-weight: 400;
+  color: #FFFFFF;
+}
+
+.restaurent-location{
+  font-size: 16px;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-top: 10px;
+}
+
+.restaurent-rating-container{
+  display: flex;
+  align-items: center;
+  margin-top: 30px;
+}
+.star-rating-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.restaurent-rating{
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-left: 5px;
+}
+.total-reviews{
+  font-size: 12px;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-left: 0;
+}
+
+.line{
+  width: 1px;
+  height: 40px;
+  background-color: #E2E8F0;
+  margin: 0 20px;
+}
+
+.cost-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.rupees-cost-container{
+  display: flex;
+  align-items: center;
+}
+.cost-per-person{
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-left: 5px;
+}
+
+.cost-text{
+  font-size: 12px;
+  font-weight: 400;
+  color: #FFFFFF;
+  margin-top: 5px;
+}
+.food-items-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}

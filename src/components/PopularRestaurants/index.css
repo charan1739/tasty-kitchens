@@ -1,0 +1,57 @@
+.restaurant-card {
+  display: flex;
+  align-items: center;   /* aligns image + text vertically */
+  margin-bottom: 20px;   /* space between cards */
+}
+
+.restaurant-image {
+  width: 160px;
+  height: 100px;
+  border-radius: 8px;
+  object-fit: cover;  /* keeps image clean */
+}
+
+.restaurant-details {
+  margin-left: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.restaurant-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #334155;
+  margin-bottom: 5px;
+}
+
+.cuisine {
+  font-size: 14px;
+  font-weight: 400;
+  color: #64748B;
+  margin-bottom: 8px;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;  /* keeps star, rating, and reviews inline */
+}
+
+.star-icon {
+  font-size: 14px;
+  color: #FFCC00;
+}
+
+.rating {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1E293B;
+  margin-left: 4px;
+}
+
+.total-reviews {
+  font-size: 12px;
+  font-weight: 400;
+  color: #64748B;
+  margin-left: 6px;
+}

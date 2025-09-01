@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.payment-success-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 85vh;
+  background-color: #f0f4f8;
+  text-align: center;
+  padding: 20px;
+}
+.success-image{
+  width: 80px;
+  height: 80px;
+  margin-bottom: 20px;
+}
+.success-heading {
+  font-family: DM Sans;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 48px;
+  text-align: center;
+  color: #1E293B;
+}
+.success-message {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  color: #475569;
+  margin-top: 15px;
+}
+
+.success-btn{
+  background-color: #F7931E;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 20px;
+}
